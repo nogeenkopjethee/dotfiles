@@ -2,37 +2,15 @@
 
 Welcome to my dotfiles repository.
 This is mainly meant for personal usage.
-
+Next to shared configuration files, this also contains some small scripts I use.
 
 ### Dependencies ###
 #### Required ####
-- Linux (or WSL)
-    - You can also use the VSCode part with Windows 10.
-    - macOS is no longer being used.
-- GNU Stow (available in your package manager in Linux)
-
-#### Vim ####
-- A recent version of Vim or NeoVim.
+- Linux, macOS or WSL
 
 #### zsh ####
 - zsh (5.3+) (recommended to set as default)
+    - [Powerlevel10k](https://github.com/romkatv/powerlevel10k#installation)
  
 ### Setup ###
-First, clone this repo using your preferred method.
-    
-After that, you can just use Stow for the symlinking. For example:
-
-    stow vim
-
-will use stow to symlink the correct configuration files.
-
-A script called `plugsetup.sh` is included to install vim-plug. After installing vim-plug in either Vim or NeoVim, don't forget to run :PlugInstall.
-##### Zsh #####
-First install [zgen](https://github.com/tarjoilija/zgen).
-You can use the included `plugsetup.sh` script if you'd like.
-
-Then use:
-
-    stow zsh
-
-Done.
+Run `install.sh`. This adds a reference to `./zsh/config.zsh` to your `.zshrc` for shared ZSH configuration.
