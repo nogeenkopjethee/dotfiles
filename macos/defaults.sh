@@ -41,3 +41,9 @@ killall ControlCenter
 # defaults delete -g NSConvolutionOverride1
 
 # killall Finder
+#
+
+# Disable window screenshot drop shadows
+defaults write com.apple.screencapture "disable-shadow" -bool "true"
+# Reset this value
+#defaults delete com.apple.screencapture "disable-shadow"
